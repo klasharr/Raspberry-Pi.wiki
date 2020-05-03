@@ -24,4 +24,5 @@
 * https://www.instructables.com/id/Raspberry-Pi-Projects/
 * https://projects.raspberrypi.org/en/projects 
 * https://www.hackster.io/OzzMaker/projects 
-* https://www.hackster.io/raspberry-pi? 
+* https://www.hackster.io/raspberry-pi
+* https://tutorials-raspberrypi.de/projekte/
