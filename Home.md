@@ -11,6 +11,7 @@
 
 ## Raspberry Component manufacturers
 
+* https://www.raspberrypi.org/products/
 * https://www.adafruit.com/
 * https://ozzmaker.com/
 
